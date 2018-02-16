@@ -1,1 +1,1 @@
-Welcome to the eKodi wiki!
+Online Property Management portal that is geared to digitize all the records for property managers and landlords. The system is designed to work across various platforms is mobile and desktop. The system gives the user a platform to manage their properties, receive payments from tenants, and provide notifications to both the users and tenants whenever payment is due, invoicing and receipting. The payment gateways integrated includes; mobile money, debit and credit cards.
